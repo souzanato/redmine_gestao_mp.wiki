@@ -1,4 +1,3 @@
-#### Instalação
 ```sh
 # Na pasta raiz do redmine
 cd plugins
