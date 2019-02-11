@@ -10,5 +10,6 @@ bundle install && RAILS_ENV=<development|production> rake redmine:plugins:redmin
 
 # Reiniciar o servidor WEB
 sudo service httpd restart
-```
+
 # As configurações iniciais atribuem todas as funcionalidades ao perfil de Gerente
+```
